@@ -1,0 +1,1 @@
+# LexiExector.ScamScriptsList
